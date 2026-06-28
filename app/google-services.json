@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "176726959667",
+    "project_id": "androidfirebaseapp-a7c90",
+    "storage_bucket": "androidfirebaseapp-a7c90.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:176726959667:android:f599497bdab2cab5526546",
+        "android_client_info": {
+          "package_name": "id.ac.polbeng.sidik.firebaseapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB_O2S_rw6246bxnTnc96bSUVvGqf-QozU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
